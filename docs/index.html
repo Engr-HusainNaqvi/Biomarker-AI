@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biomarker-AI Discovery</title>
+<meta name="description" content="Machine-learning strategies for discovering a compact, stable breast-cancer prognostic gene panel: trained on METABRIC, validated without refitting on TCGA-BRCA. Husain Naqvi, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbfd;--fg:#14161a;--muted:#5b6170;--card:#ffffff;--line:#e6e8ee;--accent:#2563eb;--accent-soft:#e8efff;--warn:#b45309}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--fg:#e8eaf0;--muted:#9aa1b2;--card:#161a22;--line:#262c38;--accent:#6ea0ff;--accent-soft:#1b2640;--warn:#f59e0b}}
+:root[data-theme="dark"]{--bg:#0e1116;--fg:#e8eaf0;--muted:#9aa1b2;--card:#161a22;--line:#262c38;--accent:#6ea0ff;--accent-soft:#1b2640;--warn:#f59e0b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:.3em 0;font-weight:800}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:800px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:14px;background:var(--card)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 12px}
+h3{font-size:18px;margin:22px 0 8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:26px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:13px}
+figure{margin:18px 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+figure img{width:100%;height:auto;display:block}
+figcaption{color:#555;font-size:13px;padding:6px 4px 0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+tr.best td{font-weight:700;color:var(--accent)}
+.note{background:var(--accent-soft);border-radius:10px;padding:14px 16px;margin:16px 0}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.chain span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.chain span.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.chain i{color:var(--muted);font-style:normal}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Project 13 · Husain Naqvi · 2026</div>
+<h1>Biomarker-AI: discovering a stable prognostic panel for breast cancer</h1>
+<p class="lead">Which machine-learning strategy finds a compact gene panel that predicts breast-cancer survival, and does it survive the move to a new cohort and a new platform? Five candidates and five hybrids, trained on METABRIC (1,978 patients) and validated without refitting on TCGA-BRCA (1,070 patients), against clinical stage, the commercial signatures and random gene sets.</p>
+<div class="btns"><a class="btn primary" href="https://biomarker-studio.streamlit.app/">Try the live app</a><a class="btn" href="https://github.com/Engr-HusainNaqvi/Biomarker-AI">GitHub repository</a><a class="btn" href="https://github.com/Engr-HusainNaqvi/Biomarker-AI/blob/main/docs/FINDINGS.md">Findings write-up</a></div>
+</div></header>
+<main class="wrap">
+<section>
+<h2>Headline</h2>
+<div class="stats">
+<div class="stat"><b>C = 0.720</b><span>final model in METABRIC CV, best of 21 methods (wins ≥ 23 of 25 paired splits against each)</span></div>
+<div class="stat"><b>+0.05–0.06</b><span>C-index over PAM50, Oncotype DX and MammaPrint gene sets on unseen TCGA RNA-seq</span></div>
+<div class="stat"><b>14 genes</b><span>in 5 co-expression clusters: proliferation, ENC1, S100P, ANGPT2, protective STAT5A</span></div>
+<div class="stat"><b>HR 1.57</b><span>per SD for disease-specific death in TCGA, adjusted for stage, age and proliferation (p = 0.006)</span></div>
+<div class="stat"><b>25 / 25</b><span>CV panels rediscovered the proliferation cluster and ENC1</span></div>
+</div>
+<div class="chain"><span>14,346 genes</span><i>→</i><span>univariate Cox screen</span><i>→</i><span class="on">co-expression clusters</span><i>→</i><span class="on">consensus stability selection (elastic net + XGBoost)</span><i>→</i><span>metagenes + age, T, N</span><i>→</i><span>ridge Cox risk</span></div>
+<div class="note"><b>What did not work, reported in full:</b>
+<ul>
+<li>Gene-level stability selection collapsed to a 5-gene panel. Selecting clusters instead was designed after seeing that result, and both versions are reported.</li>
+<li>In TCGA the final model ties clinical stage alone rather than beating it.</li>
+<li>As a gene list, the panel is not better than random 14-gene sets (75th percentile of Venet's null).</li>
+</ul>
+Its value is as an independent addition to clinical staging.</div>
+</section>
+<section>
+<h2>Benchmark (Harrell's C-index)</h2>
+<div class="tbl"><table><thead><tr><th>Method</th><th>METABRIC CV (25 splits)</th><th>TCGA PFI (95% CI)</th><th>TCGA DSS</th><th>TCGA OS</th></tr></thead><tbody><tr class=""><td>Clinical (age, T, N)</td><td>0.655</td><td>0.659 (0.608–0.708)</td><td>0.712</td><td>0.684</td></tr><tr class=""><td>PAM50 genes (refitted)</td><td>0.672</td><td>0.601</td><td>0.669</td><td>0.620</td></tr><tr class=""><td>Oncotype DX 16 genes (refitted)</td><td>0.671</td><td>0.611</td><td>0.673</td><td>0.618</td></tr><tr class=""><td>MammaPrint 70 genes (refitted)</td><td>0.655</td><td>0.598</td><td>0.667</td><td>0.616</td></tr><tr class=""><td>C1 Elastic-net Cox (124 genes)</td><td>0.692</td><td>0.630</td><td>0.712</td><td>0.649</td></tr><tr class=""><td>C2 Random survival forest</td><td>0.682</td><td>0.629</td><td>0.705</td><td>0.636</td></tr><tr class=""><td>C3 XGBoost-Cox</td><td>0.685</td><td>0.622</td><td>0.688</td><td>0.620</td></tr><tr class=""><td>C4 DeepSurv</td><td>0.685</td><td>0.634</td><td>0.721</td><td>0.657</td></tr><tr class=""><td>HB VAE-Cox</td><td>0.683</td><td>0.658</td><td>0.753</td><td>0.695</td></tr><tr class=""><td>HC Stacked super-learner</td><td>0.688</td><td>0.640</td><td>0.727</td><td>0.655</td></tr><tr class=""><td>HA v1 gene-level stability panel (5 genes)</td><td>0.636</td><td>0.555</td><td>0.578</td><td>0.561</td></tr><tr class=""><td>HA v2 cluster-level stability panel (14 genes)</td><td>0.682</td><td>0.597</td><td>0.659</td><td>0.613</td></tr><tr class="best"><td>Proposed final: HA v2 panel + age, T, N</td><td>0.720</td><td>0.660 (0.604–0.713)</td><td>0.730</td><td>0.674</td></tr></tbody></table></div>
+<p style="color:var(--muted);font-size:14px">METABRIC endpoint: disease-specific survival (646 events). TCGA endpoints follow the TCGA Clinical Data Resource: progression-free interval (144 events, primary), disease-specific survival (82) and overall survival (150). Commercial signatures are their gene sets refitted with ridge Cox, not the commercial assays.</p>
+</section>
+<section>
+<h2>Figures</h2>
+<figure><img loading="lazy" src="figures/fig1_cv_cindex.png" alt="METABRIC internal validation: C-index on 25 held-out splits for every method (dots = splits, large dot = mean). Blue = proposed, orange = published signatures and clinical baseline."><figcaption>METABRIC internal validation: C-index on 25 held-out splits for every method (dots = splits, large dot = mean). Blue = proposed, orange = published signatures and clinical baseline.</figcaption></figure><figure><img loading="lazy" src="figures/fig2_external_forest.png" alt="External validation: every model trained on METABRIC, frozen, and applied once to TCGA-BRCA RNA-seq, for progression-free interval, disease-specific and overall survival (95% bootstrap CI)."><figcaption>External validation: every model trained on METABRIC, frozen, and applied once to TCGA-BRCA RNA-seq, for progression-free interval, disease-specific and overall survival (95% bootstrap CI).</figcaption></figure><figure><img loading="lazy" src="figures/fig4_panel.png" alt="The proposed panel: five co-expression clusters (14 genes) with their Cox coefficients and how often each was selected across 100 half-samples by each learner."><figcaption>The proposed panel: five co-expression clusters (14 genes) with their Cox coefficients and how often each was selected across 100 half-samples by each learner.</figcaption></figure><figure><img loading="lazy" src="figures/fig6_panel_stability.png" alt="Panel reproducibility: how often each gene entered the panel rediscovered in each of the 25 CV training sets."><figcaption>Panel reproducibility: how often each gene entered the panel rediscovered in each of the 25 CV training sets.</figcaption></figure><figure><img loading="lazy" src="figures/fig5_km_tcga.png" alt="Kaplan–Meier curves in TCGA-BRCA by tertile of the frozen panel score."><figcaption>Kaplan–Meier curves in TCGA-BRCA by tertile of the frozen panel score.</figcaption></figure><figure><img loading="lazy" src="figures/fig3_random_null.png" alt="Random-signature null: the panel against 1,000 random 14-gene signatures (left) and 1,000 random sets with the same cluster structure (right)."><figcaption>Random-signature null: the panel against 1,000 random 14-gene signatures (left) and 1,000 random sets with the same cluster structure (right).</figcaption></figure>
+</section>
+<section><p style="color:var(--muted);font-size:14px">Research prototype: not a medical device and not for clinical decisions. Data: METABRIC (Curtis et al., Nature 2012; Pereira et al., Nat Commun 2016) and TCGA-BRCA PanCanAtlas (Hoadley et al., Cell 2018; Liu et al., Cell 2018) via cBioPortal. © 2026 Husain Naqvi. All Rights Reserved.</p></section>
+</main>
+</body>
+</html>

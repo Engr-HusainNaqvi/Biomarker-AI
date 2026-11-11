@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Biomarker-AI: Machine-Learning Strategies for Prognostic Biomarker Discovery in Breast Cancer (METABRIC to TCGA-BRCA)"
+authors:
+  - family-names: Naqvi
+    given-names: Husain
+version: 1.0.0
+date-released: 2026-11-12
+license: LicenseRef-All-Rights-Reserved
+repository-code: "https://github.com/Engr-HusainNaqvi/Biomarker-AI"
+url: "https://engr-husainnaqvi.github.io/Biomarker-AI/"
+keywords: [biomarker discovery, breast cancer, survival analysis, Cox model, stability selection, METABRIC, TCGA-BRCA, prognostic signature, machine learning, DeepSurv, random survival forest]
+references:
+  - type: article
+    authors:
+      - family-names: Curtis
+        given-names: Christina
+    title: "The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups"
+    journal: "Nature"
+    volume: 486
+    year: 2012
+    doi: 10.1038/nature10983
+  - type: article
+    authors:
+      - family-names: Venet
+        given-names: David
+    title: "Most random gene expression signatures are significantly associated with breast cancer outcome"
+    journal: "PLoS Computational Biology"
+    volume: 7
+    year: 2011
+    doi: 10.1371/journal.pcbi.1002240

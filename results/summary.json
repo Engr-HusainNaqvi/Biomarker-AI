@@ -1,0 +1,1532 @@
+{
+ "cohorts": {
+  "metabric_n": 1978,
+  "metabric_dss_events": 646,
+  "tcga_n": 1070,
+  "tcga_events": {
+   "PFI": 144,
+   "DSS": 82,
+   "OS": 150
+  },
+  "genes": 14346
+ },
+ "cv_splits": 25,
+ "cv": [
+  {
+   "method": "hD2_clinicogenomic",
+   "C": 0.7204,
+   "C_sd": 0.023,
+   "AUC5y": 0.7839,
+   "AUC10y": 0.7482,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0387,
+   "p_NB": 0.0001,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "hD_clinicogenomic",
+   "C": 0.6964,
+   "C_sd": 0.0238,
+   "AUC5y": 0.7493,
+   "AUC10y": 0.7269,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0147,
+   "p_NB": 0.1487,
+   "p_wilcoxon": 0.0007
+  },
+  {
+   "method": "c1_coxnet",
+   "C": 0.6919,
+   "C_sd": 0.0196,
+   "AUC5y": 0.7551,
+   "AUC10y": 0.7073,
+   "n_genes": 30.0,
+   "n": 25,
+   "dC_vs_hA": 0.0102,
+   "p_NB": 0.2656,
+   "p_wilcoxon": 0.0056
+  },
+  {
+   "method": "hC_stack",
+   "C": 0.6885,
+   "C_sd": 0.0223,
+   "AUC5y": 0.7518,
+   "AUC10y": 0.7036,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0068,
+   "p_NB": 0.5482,
+   "p_wilcoxon": 0.1336
+  },
+  {
+   "method": "c4_deepsurv",
+   "C": 0.6847,
+   "C_sd": 0.0195,
+   "AUC5y": 0.7455,
+   "AUC10y": 0.7057,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.003,
+   "p_NB": 0.8196,
+   "p_wilcoxon": 0.2872
+  },
+  {
+   "method": "c3_xgb",
+   "C": 0.6845,
+   "C_sd": 0.0233,
+   "AUC5y": 0.7448,
+   "AUC10y": 0.6998,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0028,
+   "p_NB": 0.8189,
+   "p_wilcoxon": 0.1908
+  },
+  {
+   "method": "hB_vaecox",
+   "C": 0.6828,
+   "C_sd": 0.0228,
+   "AUC5y": 0.7368,
+   "AUC10y": 0.7032,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0011,
+   "p_NB": 0.9149,
+   "p_wilcoxon": 0.9158
+  },
+  {
+   "method": "c2_rsf",
+   "C": 0.6819,
+   "C_sd": 0.0238,
+   "AUC5y": 0.7448,
+   "AUC10y": 0.6919,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": 0.0002,
+   "p_NB": 0.9889,
+   "p_wilcoxon": 0.6721
+  },
+  {
+   "method": "hA2_cluster_stab",
+   "C": 0.6817,
+   "C_sd": 0.02,
+   "AUC5y": 0.7362,
+   "AUC10y": 0.6956,
+   "n_genes": 15.0,
+   "n": 25,
+   "dC_vs_hA": 0.0,
+   "p_NB": 1.0,
+   "p_wilcoxon": 1.0
+  },
+  {
+   "method": "pam50_genes",
+   "C": 0.6717,
+   "C_sd": 0.0212,
+   "AUC5y": 0.7309,
+   "AUC10y": 0.6875,
+   "n_genes": 49.0,
+   "n": 25,
+   "dC_vs_hA": -0.01,
+   "p_NB": 0.3928,
+   "p_wilcoxon": 0.0516
+  },
+  {
+   "method": "oncotype16_genes",
+   "C": 0.6707,
+   "C_sd": 0.0248,
+   "AUC5y": 0.7299,
+   "AUC10y": 0.6846,
+   "n_genes": 15.0,
+   "n": 25,
+   "dC_vs_hA": -0.011,
+   "p_NB": 0.4017,
+   "p_wilcoxon": 0.0422
+  },
+  {
+   "method": "oncotype_rs",
+   "C": 0.6642,
+   "C_sd": 0.0239,
+   "AUC5y": 0.7205,
+   "AUC10y": 0.6758,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.0175,
+   "p_NB": 0.2071,
+   "p_wilcoxon": 0.0008
+  },
+  {
+   "method": "c5_modules",
+   "C": 0.657,
+   "C_sd": 0.0246,
+   "AUC5y": 0.7152,
+   "AUC10y": 0.6689,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.0247,
+   "p_NB": 0.0488,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "mammaprint70_genes",
+   "C": 0.6551,
+   "C_sd": 0.0202,
+   "AUC5y": 0.7087,
+   "AUC10y": 0.667,
+   "n_genes": 51.0,
+   "n": 25,
+   "dC_vs_hA": -0.0266,
+   "p_NB": 0.0345,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "clinical",
+   "C": 0.6547,
+   "C_sd": 0.0254,
+   "AUC5y": 0.6994,
+   "AUC10y": 0.6807,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.027,
+   "p_NB": 0.0766,
+   "p_wilcoxon": 0.0001
+  },
+  {
+   "method": "abl_stab_coxnet",
+   "C": 0.6428,
+   "C_sd": 0.0262,
+   "AUC5y": 0.6787,
+   "AUC10y": 0.662,
+   "n_genes": 7.0,
+   "n": 25,
+   "dC_vs_hA": -0.0389,
+   "p_NB": 0.003,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "abl_stab_xgb",
+   "C": 0.6407,
+   "C_sd": 0.0251,
+   "AUC5y": 0.68,
+   "AUC10y": 0.6569,
+   "n_genes": 5.0,
+   "n": 25,
+   "dC_vs_hA": -0.041,
+   "p_NB": 0.0008,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "hA_stab_consensus",
+   "C": 0.6363,
+   "C_sd": 0.0272,
+   "AUC5y": 0.672,
+   "AUC10y": 0.6539,
+   "n_genes": 5.0,
+   "n": 25,
+   "dC_vs_hA": -0.0454,
+   "p_NB": 0.0005,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "prolif5",
+   "C": 0.6279,
+   "C_sd": 0.024,
+   "AUC5y": 0.6646,
+   "AUC10y": 0.6396,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.0538,
+   "p_NB": 0.0017,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "mki67",
+   "C": 0.616,
+   "C_sd": 0.0261,
+   "AUC5y": 0.6505,
+   "AUC10y": 0.627,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.0657,
+   "p_NB": 0.0002,
+   "p_wilcoxon": 0.0
+  },
+  {
+   "method": "hE_ergated",
+   "C": 0.6099,
+   "C_sd": 0.0208,
+   "AUC5y": 0.6446,
+   "AUC10y": 0.6218,
+   "n_genes": NaN,
+   "n": 25,
+   "dC_vs_hA": -0.0718,
+   "p_NB": 0.0001,
+   "p_wilcoxon": 0.0
+  }
+ ],
+ "external": [
+  {
+   "method": "hD2_clinicogenomic",
+   "n_genes": NaN,
+   "C_PFI": 0.6598,
+   "lo_PFI": 0.6044,
+   "hi_PFI": 0.7131,
+   "AUC3y_PFI": 0.6734,
+   "HR_PFI": 1.7718,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7296,
+   "lo_DSS": 0.6675,
+   "hi_DSS": 0.7839,
+   "AUC3y_DSS": 0.7198,
+   "HR_DSS": 2.079,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6744,
+   "lo_OS": 0.615,
+   "hi_OS": 0.7333,
+   "AUC3y_OS": 0.6954,
+   "HR_OS": 1.6199,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "clinical",
+   "n_genes": NaN,
+   "C_PFI": 0.6592,
+   "lo_PFI": 0.6077,
+   "hi_PFI": 0.7079,
+   "AUC3y_PFI": 0.6873,
+   "HR_PFI": 1.6155,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7123,
+   "lo_DSS": 0.649,
+   "hi_DSS": 0.7689,
+   "AUC3y_DSS": 0.6933,
+   "HR_DSS": 1.721,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6842,
+   "lo_OS": 0.6351,
+   "hi_OS": 0.7331,
+   "AUC3y_OS": 0.6898,
+   "HR_OS": 1.531,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "hB_vaecox",
+   "n_genes": NaN,
+   "C_PFI": 0.658,
+   "lo_PFI": 0.6107,
+   "hi_PFI": 0.7061,
+   "AUC3y_PFI": 0.6566,
+   "HR_PFI": 1.5261,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7526,
+   "lo_DSS": 0.7057,
+   "hi_DSS": 0.8011,
+   "AUC3y_DSS": 0.7663,
+   "HR_DSS": 1.874,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6946,
+   "lo_OS": 0.6564,
+   "hi_OS": 0.7363,
+   "AUC3y_OS": 0.7309,
+   "HR_OS": 1.55,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "hD_clinicogenomic",
+   "n_genes": NaN,
+   "C_PFI": 0.6494,
+   "lo_PFI": 0.5942,
+   "hi_PFI": 0.6989,
+   "AUC3y_PFI": 0.6665,
+   "HR_PFI": 1.6823,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.695,
+   "lo_DSS": 0.634,
+   "hi_DSS": 0.7541,
+   "AUC3y_DSS": 0.6846,
+   "HR_DSS": 1.8604,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6532,
+   "lo_OS": 0.5953,
+   "hi_OS": 0.7103,
+   "AUC3y_OS": 0.6749,
+   "HR_OS": 1.5507,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "hC_stack",
+   "n_genes": NaN,
+   "C_PFI": 0.6404,
+   "lo_PFI": 0.5895,
+   "hi_PFI": 0.6936,
+   "AUC3y_PFI": 0.631,
+   "HR_PFI": 1.5216,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7274,
+   "lo_DSS": 0.6699,
+   "hi_DSS": 0.7831,
+   "AUC3y_DSS": 0.7399,
+   "HR_DSS": 1.9011,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6547,
+   "lo_OS": 0.6086,
+   "hi_OS": 0.7122,
+   "AUC3y_OS": 0.6951,
+   "HR_OS": 1.4193,
+   "HRp_OS": 0.0001
+  },
+  {
+   "method": "c4_deepsurv",
+   "n_genes": NaN,
+   "C_PFI": 0.6336,
+   "lo_PFI": 0.5775,
+   "hi_PFI": 0.6895,
+   "AUC3y_PFI": 0.6246,
+   "HR_PFI": 1.4936,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7207,
+   "lo_DSS": 0.661,
+   "hi_DSS": 0.7831,
+   "AUC3y_DSS": 0.7291,
+   "HR_DSS": 1.9019,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6568,
+   "lo_OS": 0.6092,
+   "hi_OS": 0.7131,
+   "AUC3y_OS": 0.6904,
+   "HR_OS": 1.3458,
+   "HRp_OS": 0.0012
+  },
+  {
+   "method": "c1_coxnet",
+   "n_genes": 124.0,
+   "C_PFI": 0.6296,
+   "lo_PFI": 0.5769,
+   "hi_PFI": 0.6826,
+   "AUC3y_PFI": 0.6238,
+   "HR_PFI": 1.5398,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.712,
+   "lo_DSS": 0.6516,
+   "hi_DSS": 0.7613,
+   "AUC3y_DSS": 0.725,
+   "HR_DSS": 1.9293,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6485,
+   "lo_OS": 0.5968,
+   "hi_OS": 0.7,
+   "AUC3y_OS": 0.69,
+   "HR_OS": 1.4518,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "c2_rsf",
+   "n_genes": NaN,
+   "C_PFI": 0.6285,
+   "lo_PFI": 0.5758,
+   "hi_PFI": 0.6819,
+   "AUC3y_PFI": 0.6192,
+   "HR_PFI": 1.3622,
+   "HRp_PFI": 0.0002,
+   "C_DSS": 0.7051,
+   "lo_DSS": 0.6465,
+   "hi_DSS": 0.764,
+   "AUC3y_DSS": 0.7263,
+   "HR_DSS": 1.6373,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6356,
+   "lo_OS": 0.593,
+   "hi_OS": 0.6891,
+   "AUC3y_OS": 0.6712,
+   "HR_OS": 1.325,
+   "HRp_OS": 0.0006
+  },
+  {
+   "method": "c3_xgb",
+   "n_genes": NaN,
+   "C_PFI": 0.622,
+   "lo_PFI": 0.5718,
+   "hi_PFI": 0.6753,
+   "AUC3y_PFI": 0.6051,
+   "HR_PFI": 1.428,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.6878,
+   "lo_DSS": 0.6325,
+   "hi_DSS": 0.7397,
+   "AUC3y_DSS": 0.7012,
+   "HR_DSS": 1.6307,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6197,
+   "lo_OS": 0.5752,
+   "hi_OS": 0.6682,
+   "AUC3y_OS": 0.653,
+   "HR_OS": 1.2894,
+   "HRp_OS": 0.0021
+  },
+  {
+   "method": "hE2_ergated_cluster",
+   "n_genes": NaN,
+   "C_PFI": 0.6175,
+   "lo_PFI": 0.5607,
+   "hi_PFI": 0.6753,
+   "AUC3y_PFI": 0.6058,
+   "HR_PFI": 1.4825,
+   "HRp_PFI": 0.0,
+   "C_DSS": 0.7042,
+   "lo_DSS": 0.6429,
+   "hi_DSS": 0.7728,
+   "AUC3y_DSS": 0.7254,
+   "HR_DSS": 1.7144,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6418,
+   "lo_OS": 0.5881,
+   "hi_OS": 0.7016,
+   "AUC3y_OS": 0.6727,
+   "HR_OS": 1.3851,
+   "HRp_OS": 0.0001
+  },
+  {
+   "method": "c5_modules",
+   "n_genes": NaN,
+   "C_PFI": 0.6169,
+   "lo_PFI": 0.5665,
+   "hi_PFI": 0.6675,
+   "AUC3y_PFI": 0.6047,
+   "HR_PFI": 1.3211,
+   "HRp_PFI": 0.0006,
+   "C_DSS": 0.6844,
+   "lo_DSS": 0.6255,
+   "hi_DSS": 0.7468,
+   "AUC3y_DSS": 0.6962,
+   "HR_DSS": 1.4668,
+   "HRp_DSS": 0.0004,
+   "C_OS": 0.6243,
+   "lo_OS": 0.5756,
+   "hi_OS": 0.6799,
+   "AUC3y_OS": 0.6593,
+   "HR_OS": 1.2811,
+   "HRp_OS": 0.0019
+  },
+  {
+   "method": "oncotype16_genes",
+   "n_genes": 15.0,
+   "C_PFI": 0.6113,
+   "lo_PFI": 0.5536,
+   "hi_PFI": 0.6631,
+   "AUC3y_PFI": 0.5922,
+   "HR_PFI": 1.2854,
+   "HRp_PFI": 0.0025,
+   "C_DSS": 0.6733,
+   "lo_DSS": 0.6015,
+   "hi_DSS": 0.7358,
+   "AUC3y_DSS": 0.6647,
+   "HR_DSS": 1.4107,
+   "HRp_DSS": 0.0021,
+   "C_OS": 0.6175,
+   "lo_OS": 0.5685,
+   "hi_OS": 0.6721,
+   "AUC3y_OS": 0.6292,
+   "HR_OS": 1.1902,
+   "HRp_OS": 0.0334
+  },
+  {
+   "method": "abl_stab_coxnet",
+   "n_genes": 9.0,
+   "C_PFI": 0.6076,
+   "lo_PFI": 0.5501,
+   "hi_PFI": 0.6632,
+   "AUC3y_PFI": 0.5995,
+   "HR_PFI": 1.3559,
+   "HRp_PFI": 0.0004,
+   "C_DSS": 0.6694,
+   "lo_DSS": 0.6042,
+   "hi_DSS": 0.7261,
+   "AUC3y_DSS": 0.6803,
+   "HR_DSS": 1.6242,
+   "HRp_DSS": 0.0001,
+   "C_OS": 0.6232,
+   "lo_OS": 0.5666,
+   "hi_OS": 0.684,
+   "AUC3y_OS": 0.6581,
+   "HR_OS": 1.2859,
+   "HRp_OS": 0.0031
+  },
+  {
+   "method": "pam50_genes",
+   "n_genes": 49.0,
+   "C_PFI": 0.6012,
+   "lo_PFI": 0.5499,
+   "hi_PFI": 0.6542,
+   "AUC3y_PFI": 0.5848,
+   "HR_PFI": 1.3068,
+   "HRp_PFI": 0.0017,
+   "C_DSS": 0.6686,
+   "lo_DSS": 0.6071,
+   "hi_DSS": 0.725,
+   "AUC3y_DSS": 0.6694,
+   "HR_DSS": 1.4704,
+   "HRp_DSS": 0.001,
+   "C_OS": 0.6201,
+   "lo_OS": 0.5723,
+   "hi_OS": 0.673,
+   "AUC3y_OS": 0.6333,
+   "HR_OS": 1.2125,
+   "HRp_OS": 0.0224
+  },
+  {
+   "method": "hE_ergated",
+   "n_genes": NaN,
+   "C_PFI": 0.5998,
+   "lo_PFI": 0.5452,
+   "hi_PFI": 0.6487,
+   "AUC3y_PFI": 0.6039,
+   "HR_PFI": 1.3886,
+   "HRp_PFI": 0.0001,
+   "C_DSS": 0.6878,
+   "lo_DSS": 0.6257,
+   "hi_DSS": 0.7516,
+   "AUC3y_DSS": 0.6951,
+   "HR_DSS": 1.6691,
+   "HRp_DSS": 0.0,
+   "C_OS": 0.6314,
+   "lo_OS": 0.578,
+   "hi_OS": 0.6837,
+   "AUC3y_OS": 0.6623,
+   "HR_OS": 1.3904,
+   "HRp_OS": 0.0
+  },
+  {
+   "method": "mammaprint70_genes",
+   "n_genes": 51.0,
+   "C_PFI": 0.5982,
+   "lo_PFI": 0.5483,
+   "hi_PFI": 0.6498,
+   "AUC3y_PFI": 0.5886,
+   "HR_PFI": 1.2837,
+   "HRp_PFI": 0.0028,
+   "C_DSS": 0.6669,
+   "lo_DSS": 0.6005,
+   "hi_DSS": 0.7239,
+   "AUC3y_DSS": 0.6972,
+   "HR_DSS": 1.4456,
+   "HRp_DSS": 0.0013,
+   "C_OS": 0.6155,
+   "lo_OS": 0.5654,
+   "hi_OS": 0.6677,
+   "AUC3y_OS": 0.6544,
+   "HR_OS": 1.1659,
+   "HRp_OS": 0.0614
+  },
+  {
+   "method": "hA2_cluster_stab",
+   "n_genes": 14.0,
+   "C_PFI": 0.5965,
+   "lo_PFI": 0.5409,
+   "hi_PFI": 0.6527,
+   "AUC3y_PFI": 0.5799,
+   "HR_PFI": 1.3643,
+   "HRp_PFI": 0.0005,
+   "C_DSS": 0.6591,
+   "lo_DSS": 0.5932,
+   "hi_DSS": 0.7202,
+   "AUC3y_DSS": 0.6651,
+   "HR_DSS": 1.5605,
+   "HRp_DSS": 0.0003,
+   "C_OS": 0.6125,
+   "lo_OS": 0.5575,
+   "hi_OS": 0.6705,
+   "AUC3y_OS": 0.641,
+   "HR_OS": 1.2162,
+   "HRp_OS": 0.0234
+  },
+  {
+   "method": "oncotype_rs",
+   "n_genes": NaN,
+   "C_PFI": 0.5896,
+   "lo_PFI": 0.5314,
+   "hi_PFI": 0.6434,
+   "AUC3y_PFI": 0.5616,
+   "HR_PFI": 1.2309,
+   "HRp_PFI": 0.0119,
+   "C_DSS": 0.6474,
+   "lo_DSS": 0.5742,
+   "hi_DSS": 0.7108,
+   "AUC3y_DSS": 0.6366,
+   "HR_DSS": 1.3293,
+   "HRp_DSS": 0.0105,
+   "C_OS": 0.5976,
+   "lo_OS": 0.5486,
+   "hi_OS": 0.6481,
+   "AUC3y_OS": 0.6039,
+   "HR_OS": 1.1422,
+   "HRp_OS": 0.1031
+  },
+  {
+   "method": "prolif5",
+   "n_genes": NaN,
+   "C_PFI": 0.5589,
+   "lo_PFI": 0.5071,
+   "hi_PFI": 0.6099,
+   "AUC3y_PFI": 0.5403,
+   "HR_PFI": 1.1844,
+   "HRp_PFI": 0.0462,
+   "C_DSS": 0.6078,
+   "lo_DSS": 0.5471,
+   "hi_DSS": 0.6692,
+   "AUC3y_DSS": 0.6116,
+   "HR_DSS": 1.2382,
+   "HRp_DSS": 0.0637,
+   "C_OS": 0.5674,
+   "lo_OS": 0.5182,
+   "hi_OS": 0.62,
+   "AUC3y_OS": 0.5854,
+   "HR_OS": 1.0797,
+   "HRp_OS": 0.3463
+  },
+  {
+   "method": "hA_stab_consensus",
+   "n_genes": 5.0,
+   "C_PFI": 0.5554,
+   "lo_PFI": 0.5026,
+   "hi_PFI": 0.6151,
+   "AUC3y_PFI": 0.5515,
+   "HR_PFI": 1.3158,
+   "HRp_PFI": 0.0015,
+   "C_DSS": 0.5784,
+   "lo_DSS": 0.5089,
+   "hi_DSS": 0.6532,
+   "AUC3y_DSS": 0.599,
+   "HR_DSS": 1.4224,
+   "HRp_DSS": 0.0027,
+   "C_OS": 0.5605,
+   "lo_OS": 0.5045,
+   "hi_OS": 0.616,
+   "AUC3y_OS": 0.5881,
+   "HR_OS": 1.2181,
+   "HRp_OS": 0.021
+  },
+  {
+   "method": "abl_stab_xgb",
+   "n_genes": 5.0,
+   "C_PFI": 0.5554,
+   "lo_PFI": 0.5026,
+   "hi_PFI": 0.6151,
+   "AUC3y_PFI": 0.5515,
+   "HR_PFI": 1.3158,
+   "HRp_PFI": 0.0015,
+   "C_DSS": 0.5784,
+   "lo_DSS": 0.5089,
+   "hi_DSS": 0.6532,
+   "AUC3y_DSS": 0.599,
+   "HR_DSS": 1.4224,
+   "HRp_DSS": 0.0027,
+   "C_OS": 0.5605,
+   "lo_OS": 0.5045,
+   "hi_OS": 0.616,
+   "AUC3y_OS": 0.5881,
+   "HR_OS": 1.2181,
+   "HRp_OS": 0.021
+  },
+  {
+   "method": "mki67",
+   "n_genes": NaN,
+   "C_PFI": 0.5448,
+   "lo_PFI": 0.495,
+   "hi_PFI": 0.5922,
+   "AUC3y_PFI": 0.5263,
+   "HR_PFI": 1.1835,
+   "HRp_PFI": 0.0458,
+   "C_DSS": 0.5758,
+   "lo_DSS": 0.5205,
+   "hi_DSS": 0.643,
+   "AUC3y_DSS": 0.5768,
+   "HR_DSS": 1.1867,
+   "HRp_DSS": 0.1311,
+   "C_OS": 0.5456,
+   "lo_OS": 0.4969,
+   "hi_OS": 0.6051,
+   "AUC3y_OS": 0.5548,
+   "HR_OS": 1.0758,
+   "HRp_OS": 0.3624
+  }
+ ],
+ "external_comparisons_dC_lo_hi_pnoninferior": {
+  "hA2_cluster_stab_vs_clinical_PFI": [
+   -0.06230128591690511,
+   -0.12727819891188935,
+   0.008051207189382513,
+   0.958
+  ],
+  "hA2_cluster_stab_vs_pam50_genes_PFI": [
+   -0.005236478375439858,
+   -0.046745261331627846,
+   0.03585355791184505,
+   0.589
+  ],
+  "hA2_cluster_stab_vs_oncotype16_genes_PFI": [
+   -0.015521341648136082,
+   -0.06308282544233111,
+   0.025258843468692727,
+   0.736
+  ],
+  "hA2_cluster_stab_vs_oncotype_rs_PFI": [
+   0.006033264690626511,
+   -0.041765118737067355,
+   0.050108575000194944,
+   0.387
+  ],
+  "hA2_cluster_stab_vs_mammaprint70_genes_PFI": [
+   -0.001254425985587713,
+   -0.040657365429533514,
+   0.03777088893075439,
+   0.515
+  ],
+  "hA2_cluster_stab_vs_prolif5_PFI": [
+   0.03626409907737398,
+   -0.017169060008597553,
+   0.08901265661963297,
+   0.08
+  ],
+  "hA2_cluster_stab_vs_c1_coxnet_PFI": [
+   -0.032829043118061244,
+   -0.0602096878143578,
+   -0.002871281048318957,
+   0.984
+  ],
+  "hA2_cluster_stab_vs_hC_stack_PFI": [
+   -0.0439033680866157,
+   -0.07649033680065663,
+   -0.012358779167626205,
+   0.998
+  ],
+  "hA2_cluster_stab_vs_hA_stab_consensus_PFI": [
+   0.04122555408320818,
+   -0.003259220646448137,
+   0.08354733278118075,
+   0.038
+  ],
+  "hA2_cluster_stab_vs_hB_vaecox_PFI": [
+   -0.06149491493595654,
+   -0.10787786096838402,
+   -0.01662305526485986,
+   0.996
+  ],
+  "hA2_cluster_stab_vs_hD2_clinicogenomic_PFI": [
+   -0.06282819936244309,
+   -0.09906875068464156,
+   -0.02750808494730383,
+   1.0
+  ],
+  "hD2_clinicogenomic_vs_pam50_genes_PFI": [
+   0.05759172098700323,
+   0.010684670709536036,
+   0.106064158641944,
+   0.011
+  ],
+  "hD2_clinicogenomic_vs_oncotype16_genes_PFI": [
+   0.04730685771430701,
+   -0.0026239141058021992,
+   0.09728289666981184,
+   0.032
+  ],
+  "hD2_clinicogenomic_vs_mammaprint70_genes_PFI": [
+   0.06157377337685537,
+   0.01508561910273871,
+   0.10794777104696514,
+   0.001
+  ],
+  "hD2_clinicogenomic_vs_c1_coxnet_PFI": [
+   0.029999156244381844,
+   -0.01323806774847293,
+   0.07569266787539926,
+   0.085
+  ],
+  "hD2_clinicogenomic_vs_hB_vaecox_PFI": [
+   0.001333284426486554,
+   -0.048500879035640515,
+   0.05234127724661119,
+   0.47
+  ],
+  "hD2_clinicogenomic_vs_hC_stack_PFI": [
+   0.01892483127582739,
+   -0.023193915863795794,
+   0.060866166472224065,
+   0.194
+  ],
+  "hD_clinicogenomic_vs_clinical_PFI": [
+   -0.009931981205778382,
+   -0.04813050982440699,
+   0.028659539596652166,
+   0.697
+  ],
+  "hD2_clinicogenomic_vs_clinical_PFI": [
+   0.0005269134455379767,
+   -0.04154676964857335,
+   0.041938245912430686,
+   0.485
+  ],
+  "hA2_cluster_stab_vs_clinical_DSS": [
+   -0.0537503995213674,
+   -0.13623665514178582,
+   0.030500769412968885,
+   0.89
+  ],
+  "hA2_cluster_stab_vs_pam50_genes_DSS": [
+   -0.009707663219360363,
+   -0.07083846355767634,
+   0.0455671904885704,
+   0.625
+  ],
+  "hA2_cluster_stab_vs_oncotype16_genes_DSS": [
+   -0.01455900658809543,
+   -0.07692166116670207,
+   0.04699416053146975,
+   0.677
+  ],
+  "hA2_cluster_stab_vs_oncotype_rs_DSS": [
+   0.011352929961329052,
+   -0.05076733824624875,
+   0.0748706057843197,
+   0.348
+  ],
+  "hA2_cluster_stab_vs_mammaprint70_genes_DSS": [
+   -0.006665599117067799,
+   -0.05639505838627583,
+   0.03839044649313635,
+   0.608
+  ],
+  "hA2_cluster_stab_vs_prolif5_DSS": [
+   0.04971851200946233,
+   -0.020029826536730307,
+   0.11895111002342451,
+   0.088
+  ],
+  "hA2_cluster_stab_vs_c1_coxnet_DSS": [
+   -0.05220036110725088,
+   -0.09001441975592916,
+   -0.016248101437370203,
+   0.999
+  ],
+  "hA2_cluster_stab_vs_hC_stack_DSS": [
+   -0.06843782499293545,
+   -0.11703012412243634,
+   -0.02713807258521359,
+   0.999
+  ],
+  "hA2_cluster_stab_vs_hA_stab_consensus_DSS": [
+   0.08021141274861994,
+   0.02281765387234926,
+   0.13759092550477375,
+   0.007
+  ],
+  "hA2_cluster_stab_vs_hB_vaecox_DSS": [
+   -0.09356776834511048,
+   -0.14845128004274302,
+   -0.04216683650956695,
+   1.0
+  ],
+  "hA2_cluster_stab_vs_hD2_clinicogenomic_DSS": [
+   -0.07060417801332045,
+   -0.11722142868064962,
+   -0.02424508999245753,
+   1.0
+  ],
+  "hD2_clinicogenomic_vs_pam50_genes_DSS": [
+   0.060896514793960084,
+   -0.0011875705426717302,
+   0.12618302765774608,
+   0.029
+  ],
+  "hD2_clinicogenomic_vs_oncotype16_genes_DSS": [
+   0.05604517142522502,
+   -0.007526805791174625,
+   0.1248791698044118,
+   0.042
+  ],
+  "hD2_clinicogenomic_vs_mammaprint70_genes_DSS": [
+   0.06393857889625265,
+   0.011307813457608954,
+   0.11646505784932001,
+   0.01
+  ],
+  "hD2_clinicogenomic_vs_c1_coxnet_DSS": [
+   0.018403816906069573,
+   -0.03496180759351821,
+   0.06797404109821444,
+   0.225
+  ],
+  "hD2_clinicogenomic_vs_hB_vaecox_DSS": [
+   -0.022963590331790025,
+   -0.07597861510811459,
+   0.03318776807703248,
+   0.799
+  ],
+  "hD2_clinicogenomic_vs_hC_stack_DSS": [
+   0.002166353020384995,
+   -0.04887690476385565,
+   0.053277191563431615,
+   0.461
+  ],
+  "hD_clinicogenomic_vs_clinical_DSS": [
+   -0.01756252086077713,
+   -0.0653456412545792,
+   0.029272547075396463,
+   0.773
+  ],
+  "hD2_clinicogenomic_vs_clinical_DSS": [
+   0.01685377849195305,
+   -0.030923436170439716,
+   0.06491554416011472,
+   0.243
+  ],
+  "hA2_cluster_stab_vs_clinical_OS": [
+   -0.07183011159512344,
+   -0.1358582059662054,
+   -0.0011686570863026035,
+   0.975
+  ],
+  "hA2_cluster_stab_vs_pam50_genes_OS": [
+   -0.007864266212246004,
+   -0.05500392486859544,
+   0.03607657475752511,
+   0.615
+  ],
+  "hA2_cluster_stab_vs_oncotype16_genes_OS": [
+   -0.005568002383546246,
+   -0.05744040888020295,
+   0.042504737175947986,
+   0.579
+  ],
+  "hA2_cluster_stab_vs_oncotype_rs_OS": [
+   0.014421517209767731,
+   -0.036948492737540126,
+   0.06401141874371628,
+   0.292
+  ],
+  "hA2_cluster_stab_vs_mammaprint70_genes_OS": [
+   -0.0020841259364901476,
+   -0.04198635896492271,
+   0.034219628246943794,
+   0.524
+  ],
+  "hA2_cluster_stab_vs_prolif5_OS": [
+   0.04349425519772818,
+   -0.011785560873158284,
+   0.10043116290512052,
+   0.072
+  ],
+  "hA2_cluster_stab_vs_c1_coxnet_OS": [
+   -0.03581261982570717,
+   -0.06767580472461122,
+   -0.004597077555482018,
+   0.988
+  ],
+  "hA2_cluster_stab_vs_hC_stack_OS": [
+   -0.04257577385662725,
+   -0.0808387831702968,
+   -0.008698694981137744,
+   0.995
+  ],
+  "hA2_cluster_stab_vs_hA_stab_consensus_OS": [
+   0.05240344793331786,
+   0.012039855391684909,
+   0.09368464552935926,
+   0.008
+  ],
+  "hA2_cluster_stab_vs_hB_vaecox_OS": [
+   -0.08267709573053282,
+   -0.1295706592408643,
+   -0.03556498731718554,
+   1.0
+  ],
+  "hA2_cluster_stab_vs_hD2_clinicogenomic_OS": [
+   -0.06188256377040394,
+   -0.09689840766424394,
+   -0.02421939118679844,
+   1.0
+  ],
+  "hD2_clinicogenomic_vs_pam50_genes_OS": [
+   0.05401829755815794,
+   0.003094991419315033,
+   0.1061311953874802,
+   0.016
+  ],
+  "hD2_clinicogenomic_vs_oncotype16_genes_OS": [
+   0.05631456138685769,
+   0.004594780990663013,
+   0.10972057081913915,
+   0.013
+  ],
+  "hD2_clinicogenomic_vs_mammaprint70_genes_OS": [
+   0.05979843783391379,
+   0.011411529992947981,
+   0.1059102855741355,
+   0.007
+  ],
+  "hD2_clinicogenomic_vs_c1_coxnet_OS": [
+   0.02606994394469676,
+   -0.013799269493618873,
+   0.06759301461826138,
+   0.093
+  ],
+  "hD2_clinicogenomic_vs_hB_vaecox_OS": [
+   -0.020794531960128884,
+   -0.07546239521248461,
+   0.028970408805782763,
+   0.781
+  ],
+  "hD2_clinicogenomic_vs_hC_stack_OS": [
+   0.01930678991377669,
+   -0.02152581415882069,
+   0.06179680299771344,
+   0.197
+  ],
+  "hD_clinicogenomic_vs_clinical_OS": [
+   -0.0313520437595601,
+   -0.0714386519849418,
+   0.008952087843116394,
+   0.933
+  ],
+  "hD2_clinicogenomic_vs_clinical_OS": [
+   -0.009947547824719509,
+   -0.05267371707159126,
+   0.03440103213134596,
+   0.673
+  ]
+ },
+ "panel": {
+  "genes": [
+   "ANGPT2",
+   "AURKA",
+   "CDCA5",
+   "CENPI",
+   "ENC1",
+   "EZH2",
+   "FAM83D",
+   "GTSE1",
+   "KIF20B",
+   "PTTG1",
+   "RACGAP1",
+   "S100P",
+   "STAT5A",
+   "TROAP"
+  ],
+  "n_genes": 14,
+  "clusters": [
+   [
+    "ENC1"
+   ],
+   [
+    "RACGAP1",
+    "KIF20B",
+    "AURKA",
+    "CDCA5",
+    "TROAP",
+    "GTSE1",
+    "PTTG1",
+    "EZH2",
+    "FAM83D",
+    "CENPI"
+   ],
+   [
+    "S100P"
+   ],
+   [
+    "ANGPT2"
+   ],
+   [
+    "STAT5A"
+   ]
+  ],
+  "coef": [
+   0.2609988781249205,
+   0.3701496726053371,
+   0.22668271552444158,
+   0.18455408719077773,
+   -0.1514620466296312
+  ],
+  "n_clusters": 5,
+  "v1_gene_panel": [
+   "ENC1",
+   "S100P",
+   "ANGPT2",
+   "STAT5A",
+   "USP30"
+  ]
+ },
+ "panel_cv_stability": {
+  "mean_jaccard": 0.30104010956644134,
+  "mean_size": 15.52,
+  "top_genes_freq": [
+   [
+    "ENC1",
+    25
+   ],
+   [
+    "S100P",
+    23
+   ],
+   [
+    "RACGAP1",
+    22
+   ],
+   [
+    "TROAP",
+    20
+   ],
+   [
+    "AURKA",
+    18
+   ],
+   [
+    "KIF20B",
+    18
+   ],
+   [
+    "STAT5A",
+    17
+   ],
+   [
+    "ZWINT",
+    16
+   ],
+   [
+    "CENPK",
+    14
+   ],
+   [
+    "CDCA5",
+    13
+   ],
+   [
+    "GTSE1",
+    13
+   ],
+   [
+    "ANGPT2",
+    12
+   ],
+   [
+    "CENPI",
+    9
+   ],
+   [
+    "KIF4A",
+    8
+   ],
+   [
+    "SPC25",
+    7
+   ],
+   [
+    "UBE2C",
+    7
+   ],
+   [
+    "UHRF1",
+    6
+   ],
+   [
+    "PKMYT1",
+    6
+   ],
+   [
+    "PLK4",
+    6
+   ],
+   [
+    "PTTG1",
+    6
+   ],
+   [
+    "KIF20A",
+    5
+   ],
+   [
+    "EZH2",
+    5
+   ],
+   [
+    "NUSAP1",
+    5
+   ],
+   [
+    "BYSL",
+    4
+   ],
+   [
+    "FAM83D",
+    4
+   ],
+   [
+    "USP30",
+    4
+   ],
+   [
+    "MKI67",
+    4
+   ],
+   [
+    "NUP155",
+    4
+   ],
+   [
+    "CCT6B",
+    3
+   ],
+   [
+    "CDC45",
+    3
+   ],
+   [
+    "COL4A1",
+    2
+   ],
+   [
+    "ITGA1",
+    2
+   ],
+   [
+    "TPX2",
+    2
+   ],
+   [
+    "FEN1",
+    2
+   ],
+   [
+    "BUB1",
+    2
+   ],
+   [
+    "UBE2S",
+    2
+   ],
+   [
+    "FPR3",
+    2
+   ],
+   [
+    "IFI30",
+    2
+   ],
+   [
+    "SDS",
+    2
+   ],
+   [
+    "PGF",
+    2
+   ]
+  ]
+ },
+ "random_null": {
+  "k": 14,
+  "panel_C_PFI_fixedlam": 0.5872232352175045,
+  "null_mean": 0.5650989450377701,
+  "null_p95": 0.6167361292003126,
+  "percentile": 75.5,
+  "frac_null_above_0.5": 0.971,
+  "metagene_null": {
+   "panel_C_PFI_fixedlam": 0.5963792654337067,
+   "null_mean": 0.5414255926022402,
+   "null_p95": 0.5968553008595988,
+   "percentile": 94.6
+  }
+ },
+ "multivariable_tcga": {
+  "PFI": {
+   "panel": {
+    "exp(coef)": 1.3221,
+    "exp(coef) lower 95%": 1.0432,
+    "exp(coef) upper 95%": 1.6756,
+    "p": 0.0209
+   },
+   "prolif": {
+    "exp(coef)": 1.0189,
+    "exp(coef) lower 95%": 0.8085,
+    "exp(coef) upper 95%": 1.2841,
+    "p": 0.8737
+   },
+   "age_10y": {
+    "exp(coef)": 1.1002,
+    "exp(coef) lower 95%": 0.9692,
+    "exp(coef) upper 95%": 1.249,
+    "p": 0.14
+   },
+   "T": {
+    "exp(coef)": 1.4025,
+    "exp(coef) lower 95%": 1.073,
+    "exp(coef) upper 95%": 1.8333,
+    "p": 0.0133
+   },
+   "N": {
+    "exp(coef)": 1.4995,
+    "exp(coef) lower 95%": 1.2481,
+    "exp(coef) upper 95%": 1.8016,
+    "p": 0.0
+   }
+  },
+  "DSS": {
+   "panel": {
+    "exp(coef)": 1.5728,
+    "exp(coef) lower 95%": 1.1403,
+    "exp(coef) upper 95%": 2.1694,
+    "p": 0.0058
+   },
+   "prolif": {
+    "exp(coef)": 0.9982,
+    "exp(coef) lower 95%": 0.7304,
+    "exp(coef) upper 95%": 1.3642,
+    "p": 0.991
+   },
+   "age_10y": {
+    "exp(coef)": 1.2187,
+    "exp(coef) lower 95%": 1.0274,
+    "exp(coef) upper 95%": 1.4457,
+    "p": 0.0232
+   },
+   "T": {
+    "exp(coef)": 1.2776,
+    "exp(coef) lower 95%": 0.8908,
+    "exp(coef) upper 95%": 1.8323,
+    "p": 0.1831
+   },
+   "N": {
+    "exp(coef)": 1.6823,
+    "exp(coef) lower 95%": 1.3295,
+    "exp(coef) upper 95%": 2.1288,
+    "p": 0.0
+   }
+  },
+  "OS": {
+   "panel": {
+    "exp(coef)": 1.272,
+    "exp(coef) lower 95%": 1.0093,
+    "exp(coef) upper 95%": 1.6031,
+    "p": 0.0415
+   },
+   "prolif": {
+    "exp(coef)": 1.0388,
+    "exp(coef) lower 95%": 0.8334,
+    "exp(coef) upper 95%": 1.295,
+    "p": 0.7348
+   },
+   "age_10y": {
+    "exp(coef)": 1.4904,
+    "exp(coef) lower 95%": 1.3133,
+    "exp(coef) upper 95%": 1.6913,
+    "p": 0.0
+   },
+   "T": {
+    "exp(coef)": 1.2126,
+    "exp(coef) lower 95%": 0.9375,
+    "exp(coef) upper 95%": 1.5685,
+    "p": 0.1421
+   },
+   "N": {
+    "exp(coef)": 1.5478,
+    "exp(coef) lower 95%": 1.2922,
+    "exp(coef) upper 95%": 1.8541,
+    "p": 0.0
+   }
+  }
+ },
+ "subtype_tcga_pfi": {
+  "LumA": {
+   "n": 499,
+   "events": 57,
+   "C_PFI": 0.5607594936708861
+  },
+  "LumB": {
+   "n": 197,
+   "events": 24,
+   "C_PFI": 0.4973347547974414
+  },
+  "Her2": {
+   "n": 78,
+   "events": 15,
+   "C_PFI": 0.7112068965517241
+  },
+  "Basal": {
+   "n": 171,
+   "events": 25,
+   "C_PFI": 0.4714285714285714
+  }
+ },
+ "stack_weights_cv_mean": {
+  "c1_coxnet": 0.24,
+  "c2_rsf": -0.033,
+  "c3_xgb": 0.119,
+  "c4_deepsurv": 0.131,
+  "c5_modules": 0.046
+ },
+ "stack_weights_external": {
+  "c1_coxnet": 0.139,
+  "c2_rsf": 0.042,
+  "c3_xgb": 0.023,
+  "c4_deepsurv": 0.095,
+  "c5_modules": 0.058
+ },
+ "er_gated_panels": {
+  "panel_pos": [
+   "ENC1",
+   "STAT5A",
+   "RACGAP1",
+   "GSTK1",
+   "CCT6B"
+  ],
+  "panel_neg": [
+   "ALOX12P2",
+   "MAP7D2",
+   "MMP1",
+   "NCBP2",
+   "SLC39A8"
+  ],
+  "er_pos_frac_test": 0.7532710280373832
+ },
+ "er_gated_cluster_panels": {
+  "clusters_pos": [
+   [
+    "RACGAP1",
+    "KIF20A",
+    "CDCA5",
+    "PTTG1",
+    "AURKA",
+    "ASF1B",
+    "KIF4A",
+    "TROAP",
+    "FAM83D",
+    "CENPF"
+   ],
+   [
+    "STAT5A"
+   ],
+   [
+    "ENC1"
+   ]
+  ],
+  "clusters_neg": [
+   [
+    "CLEC12A",
+    "RCSD1",
+    "ARRDC5",
+    "TMEM176A",
+    "NLRP1",
+    "IL18RAP",
+    "IL18R1",
+    "DOK3",
+    "TOX2",
+    "PTK2B"
+   ],
+   [
+    "ALOX12P2"
+   ],
+   [
+    "MAP7D2"
+   ]
+  ]
+ },
+ "metabric_followup_median_months_reverse_km": 144.66666666666652
+}
