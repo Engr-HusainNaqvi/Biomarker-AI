@@ -1,4 +1,4 @@
-# Biomarker-AI: Machine-Learning Strategies for Biomarker Discovery
+# Biomarker-AI: Machine Learning on Co-Expression Clusters Yields Stable Prognostic Gene Panels in Breast Cancer
 
 **Project 13 · Husain Naqvi · 2026** · cancer genomics / survival analysis · [findings write-up](docs/FINDINGS.md) · [figure gallery](https://engr-husainnaqvi.github.io/Biomarker-AI/) · [live app](https://biomarker-studio.streamlit.app/)
 
